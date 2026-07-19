@@ -1,0 +1,26 @@
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--space-6);
+  padding-right: var(--space-6);
+
+  @media (min-width: 640px) {
+    padding-left: var(--space-8);
+    padding-right: var(--space-8);
+  }
+
+  @media (min-width: 1024px) {
+    padding-left: var(--space-12);
+    padding-right: var(--space-12);
+  }
+
+  &--narrow {
+    max-width: var(--max-width-narrow);
+  }
+
+  &--wide {
+    max-width: var(--max-width-wide);
+  }
+}

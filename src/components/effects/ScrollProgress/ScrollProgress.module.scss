@@ -1,0 +1,11 @@
+.progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--color-gradient-primary);
+  transform-origin: top;
+  z-index: var(--z-overlay);
+  pointer-events: none;
+}

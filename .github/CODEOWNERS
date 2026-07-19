@@ -1,0 +1,9 @@
+# Global owners
+* @radar-pro/maintainers
+
+# Documentation
+*.md @radar-pro/docs
+
+# Configuration
+wrangler.toml @radar-pro/infra
+vite.config.ts @radar-pro/frontend
